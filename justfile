@@ -5,7 +5,7 @@ set shell := ["bash", "-uc"]
 odin_dir := env_var("HOME") / "odin-dev"
 odin     := odin_dir / "odin"
 odinfmt  := odin_dir / "odinfmt"
-source   := "src"
+source   := "."
 binary   := `basename "$PWD"`
 
 odin_release_api := "https://api.github.com/repos/odin-lang/Odin/releases/latest"
