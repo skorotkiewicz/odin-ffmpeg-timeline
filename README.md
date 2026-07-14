@@ -2,6 +2,8 @@
 
 A tiny declarative FFmpeg timeline builder in Odin.
 
+![FFmpeg timeline preview](screenshot.png)
+
 The model is deliberately simple:
 
 ```text
